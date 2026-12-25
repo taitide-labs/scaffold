@@ -2,16 +2,16 @@
 
 [tools]
 bun = "1.4.5"
-uv = "0.13.9"
+uv = "0.14.0"
 copier = "9.19.1"
-hk = "2.12.0"
+hk = "2.17.0"
 oxlint = "1.94.0"
 oxfmt = "0.78.0"
-rumdl = "0.3.4"
+rumdl = "0.4.2"
 lychee = "0.24.2"
-typos = "1.52.2"
+typos = "1.53.0"
 gitleaks = "8.30.1"
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 "github:huacnlee/autocorrect" = "2.16.3"
 "github:1jehuang/mermaid-rs-renderer" = "0.3.1"
 
